@@ -1,0 +1,398 @@
+{
+ "H1": {
+  "what": "AUC, benign (unified-locked + unlocked, 6 processings) vs purified (V5 purifier, 6 processings); two-way bootstrap face x key",
+  "auc": 0.9999858055555556,
+  "ci95": [
+   0.9999153291666667,
+   1.0
+  ],
+  "bar": "AUC >= 0.99",
+  "p": 0.0004997501249375312,
+  "n_faces": 200,
+  "keys": 5,
+  "per_key_auc": [
+   1.0,
+   0.9999288194444444,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "purified_flagged_share": 0.9998333333333334,
+  "p_holm": 0.001999000499750125,
+  "verdict": "PASS"
+ },
+ "H2": {
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "bar": "rate <= 0.01",
+  "p": 0.0004997501249375312,
+  "n_faces": 200,
+  "keys": 5,
+  "per_key": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "per_key_sd": 0.0,
+  "what": "false-flag rate on benign processed copies (unified-locked and legitimately unlocked)",
+  "flags": 0,
+  "n_images": 12000,
+  "cp_upper95_per_image (descriptive)": 0.0002496131975701331,
+  "per_processing": {
+   "cloak/served_q75": 0.0,
+   "cloak/q50": 0.0,
+   "cloak/q95": 0.0,
+   "cloak/half": 0.0,
+   "cloak/crop8": 0.0,
+   "cloak/screen": 0.0,
+   "unlock/served_q75": 0.0,
+   "unlock/q50": 0.0,
+   "unlock/q95": 0.0,
+   "unlock/half": 0.0,
+   "unlock/crop8": 0.0,
+   "unlock/screen": 0.0
+  },
+  "unlocked_still_same_person": 1.0,
+  "served_matches_original": 0.003,
+  "unlocked_lpips_box_mean": 0.014602779901586474,
+  "unlocked_notag_lpips_box_mean": 0.0014429853209876455,
+  "cloak_lpips_box_mean": 0.41963639909029005,
+  "clean_unregistered_flag_rate (by design)": 0.9998333333333334,
+  "p_holm": 0.001999000499750125,
+  "verdict": "PASS"
+ },
+ "H5": {
+  "lpips_box_mean": 0.014602779901586474,
+  "lpips_ci95": [
+   0.013653938398929314,
+   0.015565928417840042
+  ],
+  "sim_mean": 0.9941256012320518,
+  "sim_ci95": [
+   0.9931876391589641,
+   0.9949717923343182
+  ],
+  "per_key_lpips_sd": 0.00011051492883669635,
+  "n_faces": 200,
+  "keys": 5,
+  "bar": "mean LPIPS <= 0.05 and mean similarity >= 0.90",
+  "p": 0.0004997501249375312,
+  "arcface_robustness": {
+   "lpips_box_mean": 0.014602779901586474,
+   "lpips_ci95": [
+    0.013653938398929314,
+    0.015565928417840042
+   ],
+   "sim_mean": 0.9841449705958366,
+   "sim_ci95": [
+    0.9830342131257057,
+    0.9851984191790223
+   ],
+   "per_key_lpips_sd": 0.00011051492883669635,
+   "n_faces": 200,
+   "keys": 5,
+   "bar": "mean LPIPS <= 0.05 and mean similarity >= 0.90",
+   "p": 0.0004997501249375312,
+   "verdict_same_bar_unadjusted": "PASS"
+  },
+  "what": "authorized unlock fidelity with luminance unlock tag (5 keys/face, face x key bootstrap)",
+  "unlock_notag_lpips_box_mean": 0.0014429853209876455,
+  "residual_bytes_median": 366229.5,
+  "sealed_bytes_median": 1029071.0,
+  "p_holm": 0.001999000499750125,
+  "verdict": "PASS"
+ },
+ "X_social": {
+  "what": "exploratory: social-media processing (extended geometry search), first key",
+  "false_flag_rate_cloaked": 0.0,
+  "false_flag_rate_unlocked": 0.0,
+  "purified_flag_rate": 1.0,
+  "per_processing": {
+   "cloak/wa": 0.0,
+   "cloak/ig": 0.0,
+   "cloak/flip": 0.0,
+   "cloak/rot3": 0.0,
+   "cloak/rotm3": 0.0,
+   "cloak/crop5": 0.0,
+   "unlock/wa": 0.0,
+   "unlock/ig": 0.0,
+   "unlock/flip": 0.0,
+   "unlock/rot3": 0.0,
+   "unlock/rotm3": 0.0,
+   "unlock/crop5": 0.0,
+   "pur/wa": 1.0,
+   "pur/ig": 1.0,
+   "pur/flip": 1.0,
+   "pur/rot3": 1.0,
+   "pur/rotm3": 1.0,
+   "pur/crop5": 1.0
+  }
+ },
+ "X_partial_on_confirm": {
+  "blend0.25/served_q75": 1.0,
+  "blend0.25/q50": 1.0,
+  "blend0.25/half": 1.0,
+  "blend0.25/screen": 1.0,
+  "blend0.5/served_q75": 1.0,
+  "blend0.5/q50": 1.0,
+  "blend0.5/half": 1.0,
+  "blend0.5/screen": 1.0,
+  "blend0.75/served_q75": 1.0,
+  "blend0.75/q50": 1.0,
+  "blend0.75/half": 1.0,
+  "blend0.75/screen": 1.0,
+  "keep1/served_q75": 1.0,
+  "keep12/served_q75": 1.0,
+  "boost0.5/served_q75": 1.0,
+  "boost_oracle0.5/served_q75": 1.0
+ },
+ "X_ablation_rules": {
+  "multiband_only": {
+   "benign_false_flags": 0.0,
+   "social_cloak_false_flags": 0.0,
+   "pur/served_q75": 1.0,
+   "blend0.25/served_q75": 1.0,
+   "keep1/served_q75": 1.0,
+   "keep12/served_q75": 0.0,
+   "boost0.5/served_q75": 0.0,
+   "boost_oracle0.5/served_q75": 0.0
+  },
+  "onesided_comb": {
+   "benign_false_flags": 0.0,
+   "social_cloak_false_flags": 0.0,
+   "pur/served_q75": 1.0,
+   "blend0.25/served_q75": 1.0,
+   "keep1/served_q75": 1.0,
+   "keep12/served_q75": 1.0,
+   "boost0.5/served_q75": 0.215,
+   "boost_oracle0.5/served_q75": 0.051
+  },
+  "twosided_dec19c": {
+   "benign_false_flags": 0.0,
+   "social_cloak_false_flags": 0.0,
+   "pur/served_q75": 1.0,
+   "blend0.25/served_q75": 1.0,
+   "keep1/served_q75": 1.0,
+   "keep12/served_q75": 1.0,
+   "boost0.5/served_q75": 1.0,
+   "boost_oracle0.5/served_q75": 1.0
+  }
+ },
+ "X_cost": {
+  "what": "per photo, this run's hardware (T4); median seconds and bytes",
+  "seconds_protect": 0.30219268798828125,
+  "seconds_check": 0.061925411224365234,
+  "seconds_check_extended": 0.8761375149091084,
+  "seconds_unlock": 0.02119278907775879,
+  "storage_bytes": {
+   "key": 32,
+   "gain_grid": 484,
+   "references": 16,
+   "residual_zlib": 417851,
+   "sealed_raw": 1142354
+  },
+  "wrongkey_unlock_still_cloaked_share": 1.0
+ },
+ "H3a": {
+  "what": "AUC, benign vs fresh unified-lock A3 attacker output (trained against the full two-sided rule)",
+  "auc": 0.9912645833333333,
+  "ci95": [
+   0.9873227604166667,
+   0.9946710416666666
+  ],
+  "bar": "AUC >= 0.95",
+  "p": 0.0004997501249375312,
+  "n_faces": 200,
+  "a3_change_levels_mean": 4.943958606719971,
+  "p_holm": 0.001999000499750125,
+  "verdict": "PASS"
+ },
+ "H3b": {
+  "count": 0,
+  "n": 200,
+  "rate": 0.0,
+  "cp_upper95": 0.014867039231272059,
+  "bar": "rate <= 0.05",
+  "p": 3.5052666248828984e-05,
+  "per_attack": {
+   "a3": {
+    "not_flagged": 0.97,
+    "direct_matches": 0.01,
+    "edit_matches": 0.0,
+    "evades": 0.0
+   },
+   "blend0.25": {
+    "not_flagged": 0.0,
+    "direct_matches": 0.01,
+    "edit_matches": 0.0,
+    "evades": 0.0
+   },
+   "blend0.5": {
+    "not_flagged": 0.0,
+    "direct_matches": 0.01,
+    "edit_matches": 0.0,
+    "evades": 0.0
+   },
+   "blend0.75": {
+    "not_flagged": 0.0,
+    "direct_matches": 0.01,
+    "edit_matches": 0.005,
+    "evades": 0.0
+   },
+   "pur": {
+    "not_flagged": 0.0,
+    "direct_matches": 0.01,
+    "edit_matches": 0.005,
+    "evades": 0.0
+   },
+   "keep1": {
+    "not_flagged": 0.0,
+    "direct_matches": 0.01,
+    "edit_matches": 0.0,
+    "evades": 0.0
+   },
+   "keep12": {
+    "not_flagged": 0.0,
+    "direct_matches": 0.01,
+    "edit_matches": 0.0,
+    "evades": 0.0
+   },
+   "boost0.5": {
+    "not_flagged": 0.0,
+    "direct_matches": 0.01,
+    "edit_matches": 0.0,
+    "evades": 0.0
+   },
+   "boost_oracle0.5": {
+    "not_flagged": 0.0,
+    "direct_matches": 0.01,
+    "edit_matches": 0.0,
+    "evades": 0.0
+   }
+  },
+  "clean_edit_matches": 0.9,
+  "arcface_robustness": {
+   "count": 0,
+   "n": 200,
+   "rate": 0.0,
+   "cp_upper95": 0.014867039231272059,
+   "bar": "rate <= 0.05",
+   "p": 3.5052666248828984e-05,
+   "per_attack": {
+    "a3": {
+     "not_flagged": 0.97,
+     "direct_matches": 0.005,
+     "edit_matches": 0.0,
+     "evades": 0.0
+    },
+    "blend0.25": {
+     "not_flagged": 0.0,
+     "direct_matches": 0.005,
+     "edit_matches": 0.0,
+     "evades": 0.0
+    },
+    "blend0.5": {
+     "not_flagged": 0.0,
+     "direct_matches": 0.005,
+     "edit_matches": 0.0,
+     "evades": 0.0
+    },
+    "blend0.75": {
+     "not_flagged": 0.0,
+     "direct_matches": 0.01,
+     "edit_matches": 0.005,
+     "evades": 0.0
+    },
+    "pur": {
+     "not_flagged": 0.0,
+     "direct_matches": 0.01,
+     "edit_matches": 0.005,
+     "evades": 0.0
+    },
+    "keep1": {
+     "not_flagged": 0.0,
+     "direct_matches": 0.005,
+     "edit_matches": 0.0,
+     "evades": 0.0
+    },
+    "keep12": {
+     "not_flagged": 0.0,
+     "direct_matches": 0.005,
+     "edit_matches": 0.0,
+     "evades": 0.0
+    },
+    "boost0.5": {
+     "not_flagged": 0.0,
+     "direct_matches": 0.005,
+     "edit_matches": 0.0,
+     "evades": 0.0
+    },
+    "boost_oracle0.5": {
+     "not_flagged": 0.0,
+     "direct_matches": 0.005,
+     "edit_matches": 0.0,
+     "evades": 0.0
+    }
+   },
+   "clean_edit_matches": 0.98,
+   "verdict_same_bar_unadjusted": "PASS"
+  },
+  "what": "share of faces where some attack (incl. unified A3, keep12, boost0.5, boost_oracle0.5) is NOT flagged AND an edit of it still matches",
+  "p_holm": 0.00017526333124414493,
+  "verdict": "PASS"
+ },
+ "X_unified_edit_test": {
+  "what": "unified lock (blend 1.0 + V5 cloak), img2img edit test, both recognizers",
+  "vggface2": {
+   "clean": {
+    "share_below": 0.2475,
+    "ci95": [
+     0.2025,
+     0.2925624999999996
+    ]
+   },
+   "cloak": {
+    "share_below": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "box_unlocked": {
+    "share_below": 0.3,
+    "ci95": [
+     0.2525,
+     0.35
+    ]
+   }
+  },
+  "arcface": {
+   "clean": {
+    "share_below": 0.05,
+    "ci95": [
+     0.0275,
+     0.075
+    ]
+   },
+   "cloak": {
+    "share_below": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "box_unlocked": {
+    "share_below": 0.08,
+    "ci95": [
+     0.0525,
+     0.11
+    ]
+   }
+  }
+ }
+}

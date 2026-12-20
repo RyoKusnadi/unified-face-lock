@@ -1,0 +1,10 @@
+{
+ "tau1": 0.8951673677569896,
+ "tau2": 0.31965306980832064,
+ "taut": 0.6234188977193077,
+ "taub": 0.8772754480068615,
+ "tau1_hi": 1.1,
+ "tau2_hi": 1.25,
+ "source": "Unchanged dec19c rule from 60 tuning faces (sfhq_tune30 + ffhq_tune30, 5 keys each)",
+ "rule": "valid if tag ratio >= taut OR (tau1 <= band-1 ratio <= tau1_hi AND tau2 <= band-2 ratio <= tau2_hi AND broadband ratio >= taub); flagged otherwise"
+}

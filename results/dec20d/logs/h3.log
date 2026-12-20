@@ -1,0 +1,27 @@
+/usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.
+  deprecate("torch_dtype", "1.0.0", _TORCH_DTYPE_DEPRECATION_MESSAGE)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files:  38%|███▊      | 5/13 [00:00<00:00, 46.93it/s]Fetching 13 files:  85%|████████▍ | 11/13 [00:03<00:00,  2.58it/s]Fetching 13 files: 100%|██████████| 13/13 [00:15<00:00,  1.19s/it]
+Loading pipeline components...:   0%|          | 0/6 [00:00<?, ?it/s]Loading pipeline components...:  17%|█▋        | 1/6 [00:02<00:11,  2.35s/it]Loading pipeline components...:  67%|██████▋   | 4/6 [00:02<00:00,  2.07it/s]
+Loading weights:   0%|          | 0/196 [00:00<?, ?it/s][ALoading weights: 100%|██████████| 196/196 [00:00<00:00, 3612.09it/s]
+Loading pipeline components...: 100%|██████████| 6/6 [00:02<00:00,  3.09it/s]Loading pipeline components...: 100%|██████████| 6/6 [00:02<00:00,  2.20it/s]
+0 66s {'a3': 1.032, 'blend0.25': 0.862, 'blend0.5': 0.607, 'blend0.75': 0.351, 'pur': 0.131, 'keep1': 0.409, 'keep12': 0.723, 'boost0.5': 0.759, 'boost_oracle0.5': 0.737}
+10 679s {'a3': 1.057, 'blend0.25': 0.878, 'blend0.5': 0.64, 'blend0.75': 0.401, 'pur': 0.384, 'keep1': 0.43, 'keep12': 0.736, 'boost0.5': 0.776, 'boost_oracle0.5': 0.745}
+20 1290s {'a3': 1.038, 'blend0.25': 0.848, 'blend0.5': 0.579, 'blend0.75': 0.31, 'pur': 0.131, 'keep1': 0.27, 'keep12': 0.744, 'boost0.5': 0.751, 'boost_oracle0.5': 0.737}
+30 1902s {'a3': 1.043, 'blend0.25': 0.864, 'blend0.5': 0.611, 'blend0.75': 0.357, 'pur': 0.104, 'keep1': 0.394, 'keep12': 0.747, 'boost0.5': 0.76, 'boost_oracle0.5': 0.735}
+40 2515s {'a3': 1.012, 'blend0.25': 0.871, 'blend0.5': 0.625, 'blend0.75': 0.378, 'pur': 0.139, 'keep1': 0.429, 'keep12': 0.768, 'boost0.5': 0.771, 'boost_oracle0.5': 0.728}
+50 3128s {'a3': 1.04, 'blend0.25': 0.863, 'blend0.5': 0.608, 'blend0.75': 0.354, 'pur': 0.287, 'keep1': 0.367, 'keep12': 0.76, 'boost0.5': 0.759, 'boost_oracle0.5': 0.744}
+60 3727s {'a3': 1.031, 'blend0.25': 0.863, 'blend0.5': 0.609, 'blend0.75': 0.356, 'pur': 0.129, 'keep1': 0.385, 'keep12': 0.685, 'boost0.5': 0.766, 'boost_oracle0.5': 0.742}
+70 4317s {'a3': 1.033, 'blend0.25': 0.875, 'blend0.5': 0.634, 'blend0.75': 0.382, 'pur': 0.133, 'keep1': 0.412, 'keep12': 0.764, 'boost0.5': 0.776, 'boost_oracle0.5': 0.748}
+80 4906s {'a3': 1.016, 'blend0.25': 0.881, 'blend0.5': 0.645, 'blend0.75': 0.409, 'pur': 0.372, 'keep1': 0.451, 'keep12': 0.73, 'boost0.5': 0.779, 'boost_oracle0.5': 0.747}
+90 5497s {'a3': 1.052, 'blend0.25': 0.852, 'blend0.5': 0.586, 'blend0.75': 0.321, 'pur': 0.055, 'keep1': 0.285, 'keep12': 0.731, 'boost0.5': 0.753, 'boost_oracle0.5': 0.734}
+100 6086s {'a3': 1.028, 'blend0.25': 0.862, 'blend0.5': 0.608, 'blend0.75': 0.353, 'pur': 0.096, 'keep1': 0.297, 'keep12': 0.721, 'boost0.5': 0.759, 'boost_oracle0.5': 0.743}
+110 6679s {'a3': 1.02, 'blend0.25': 0.881, 'blend0.5': 0.644, 'blend0.75': 0.408, 'pur': 0.309, 'keep1': 0.43, 'keep12': 0.765, 'boost0.5': 0.785, 'boost_oracle0.5': 0.74}
+120 7268s {'a3': 1.003, 'blend0.25': 0.853, 'blend0.5': 0.588, 'blend0.75': 0.321, 'pur': 0.058, 'keep1': 0.284, 'keep12': 0.683, 'boost0.5': 0.765, 'boost_oracle0.5': 0.737}
+130 7856s {'a3': 1.027, 'blend0.25': 0.868, 'blend0.5': 0.62, 'blend0.75': 0.372, 'pur': 0.242, 'keep1': 0.434, 'keep12': 0.751, 'boost0.5': 0.777, 'boost_oracle0.5': 0.746}
+140 8440s {'a3': 1.015, 'blend0.25': 0.882, 'blend0.5': 0.647, 'blend0.75': 0.412, 'pur': 0.263, 'keep1': 0.473, 'keep12': 0.743, 'boost0.5': 0.793, 'boost_oracle0.5': 0.749}
+150 9025s {'a3': 1.018, 'blend0.25': 0.858, 'blend0.5': 0.599, 'blend0.75': 0.34, 'pur': 0.174, 'keep1': 0.318, 'keep12': 0.745, 'boost0.5': 0.757, 'boost_oracle0.5': 0.739}
+160 9615s {'a3': 1.016, 'blend0.25': 0.871, 'blend0.5': 0.626, 'blend0.75': 0.378, 'pur': 0.248, 'keep1': 0.376, 'keep12': 0.755, 'boost0.5': 0.776, 'boost_oracle0.5': 0.747}
+170 10204s {'a3': 1.027, 'blend0.25': 0.876, 'blend0.5': 0.628, 'blend0.75': 0.372, 'pur': 0.137, 'keep1': 0.337, 'keep12': 0.758, 'boost0.5': 0.771, 'boost_oracle0.5': 0.746}
+180 10799s {'a3': 1.039, 'blend0.25': 0.873, 'blend0.5': 0.629, 'blend0.75': 0.385, 'pur': 0.178, 'keep1': 0.48, 'keep12': 0.78, 'boost0.5': 0.774, 'boost_oracle0.5': 0.734}
+190 11389s {'a3': 1.031, 'blend0.25': 0.879, 'blend0.5': 0.642, 'blend0.75': 0.404, 'pur': 0.158, 'keep1': 0.451, 'keep12': 0.802, 'boost0.5': 0.776, 'boost_oracle0.5': 0.74}

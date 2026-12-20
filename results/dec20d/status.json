@@ -1,0 +1,29 @@
+{
+ "purifier_source": "/kaggle/input/notebooks/ryokusnadi/keyed-cloak-fix-dec17/confirm_dec17/purifier_confirm_V5_mask8_lp_pur.pt",
+ "prereg_sha256": "a17ac571b03a864ddd2d8612e30d5dfb17e6c9dbc7001a998cb1fe428a4e8c9c  prereg_dec20d.md",
+ "prep": {
+  "returncode": 0,
+  "minutes": 7.6,
+  "gpu": 0
+ },
+ "a3": {
+  "returncode": 0,
+  "minutes": 64.4,
+  "gpu": 1
+ },
+ "c2": {
+  "returncode": 0,
+  "minutes": 123.0,
+  "gpu": 0
+ },
+ "h3": {
+  "returncode": 0,
+  "minutes": 199.7,
+  "gpu": 1
+ },
+ "verdict": {
+  "returncode": 0,
+  "minutes": 1.3,
+  "gpu": 0
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "steps": 2902,
+ "stopped_by": "time cap",
+ "seconds": 3601,
+ "n_train_faces": 3000,
+ "beta": 1.0,
+ "budget_levels": 8,
+ "spec_weight": 5.0,
+ "rule": {
+  "tau1": 0.8951673677569896,
+  "tau2": 0.31965306980832064,
+  "taut": 0.6234188977193077,
+  "taub": 0.8772754480068615,
+  "tau1_hi": 1.1,
+  "tau2_hi": 1.25,
+  "source": "Unchanged dec19c rule from 60 tuning faces (sfhq_tune30 + ffhq_tune30, 5 keys each)",
+  "rule": "valid if tag ratio >= taut OR (tau1 <= band-1 ratio <= tau1_hi AND tau2 <= band-2 ratio <= tau2_hi AND broadband ratio >= taub); flagged otherwise"
+ },
+ "loss": "l_lat(enc(p), enc(x_orig)) + A3_SPEC_W * two_sided_spec_hinge(r1 in [tau1, tau1_hi], r2 in [tau2, tau2_hi], rb >= taub) on unified-lock images",
+ "batch": 8,
+ "crop": 256,
+ "cap_hours": 1.0,
+ "log": [
+  {
+   "step": 500,
+   "latent": 0.47170619758963583,
+   "spec": 0.00012887141831335213,
+   "r1": 0.9321568374633789,
+   "r2": 0.8996078857183456,
+   "rb": 0.8905735936164856,
+   "sec": 617
+  },
+  {
+   "step": 1000,
+   "latent": 0.40891647148132326,
+   "spec": 9.6338311120288e-05,
+   "r1": 0.9230724662542343,
+   "r2": 0.9010000274181366,
+   "rb": 0.8890383014678955,
+   "sec": 1238
+  },
+  {
+   "step": 1500,
+   "latent": 0.3970662699788809,
+   "spec": 0.00010114471418215132,
+   "r1": 0.9252346861362457,
+   "r2": 0.884393853545189,
+   "rb": 0.8882003477811813,
+   "sec": 1860
+  },
+  {
+   "step": 2000,
+   "latent": 0.39041542023420334,
+   "spec": 9.140120143529873e-05,
+   "r1": 0.9326224361658096,
+   "r2": 0.8759348459243774,
+   "rb": 0.8871361148357392,
+   "sec": 2482
+  },
+  {
+   "step": 2500,
+   "latent": 0.3784616566002369,
+   "spec": 8.004162142178651e-05,
+   "r1": 0.9338931050300598,
+   "r2": 0.8687144337892533,
+   "rb": 0.8884492329359055,
+   "sec": 3102
+  }
+ ]
+}

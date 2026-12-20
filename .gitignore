@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.ckpt
+.ipynb_checkpoints/
+.env
+.env.*
+*.log.tmp
+.DS_Store

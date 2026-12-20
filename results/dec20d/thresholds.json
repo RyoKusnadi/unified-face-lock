@@ -1,0 +1,32 @@
+{
+ "sfhq": {
+  "vggface2": {
+   "threshold": 0.6641983985900879,
+   "impostor_pairs": 79800
+  },
+  "casia-webface": {
+   "threshold": 0.6455946564674377,
+   "impostor_pairs": 79800
+  },
+  "arcface": {
+   "threshold": 0.3987811505794525,
+   "impostor_pairs": 79800,
+   "n_faces": 400
+  }
+ },
+ "ffhq": {
+  "vggface2": {
+   "threshold": 0.6847083568572998,
+   "impostor_pairs": 79800
+  },
+  "casia-webface": {
+   "threshold": 0.6738052368164062,
+   "impostor_pairs": 79800
+  },
+  "arcface": {
+   "threshold": 0.22057105600833893,
+   "impostor_pairs": 79800,
+   "n_faces": 400
+  }
+ }
+}

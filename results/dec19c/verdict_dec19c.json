@@ -1,0 +1,334 @@
+{
+ "H1": {
+  "what": "AUC, benign (cloaked + unlocked, 6 processings) vs purified (V5 purifier, 6 processings); two-way bootstrap face x key",
+  "auc": 1.0,
+  "ci95": [
+   1.0,
+   1.0
+  ],
+  "bar": "AUC >= 0.99",
+  "p": 0.0004997501249375312,
+  "n_faces": 200,
+  "keys": 5,
+  "per_key_auc": [
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "purified_flagged_share": 1.0,
+  "p_holm": 0.001999000499750125,
+  "verdict": "PASS"
+ },
+ "H2": {
+  "rate": 0.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "bar": "rate <= 0.01",
+  "p": 0.0004997501249375312,
+  "n_faces": 200,
+  "keys": 5,
+  "per_key": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "per_key_sd": 0.0,
+  "what": "false-flag rate on benign processed copies (cloaked and legitimately unlocked)",
+  "flags": 0,
+  "n_images": 12000,
+  "cp_upper95_per_image (descriptive)": 0.0002496131975701331,
+  "per_processing": {
+   "cloak/served_q75": 0.0,
+   "cloak/q50": 0.0,
+   "cloak/q95": 0.0,
+   "cloak/half": 0.0,
+   "cloak/crop8": 0.0,
+   "cloak/screen": 0.0,
+   "unlock/served_q75": 0.0,
+   "unlock/q50": 0.0,
+   "unlock/q95": 0.0,
+   "unlock/half": 0.0,
+   "unlock/crop8": 0.0,
+   "unlock/screen": 0.0
+  },
+  "unlocked_still_same_person": 1.0,
+  "unlocked_lpips_box_mean": 0.015535320679889992,
+  "cloak_lpips_box_mean": 0.1722714855223894,
+  "clean_unregistered_flag_rate (by design)": 1.0,
+  "p_holm": 0.001999000499750125,
+  "verdict": "PASS"
+ },
+ "X_social": {
+  "what": "exploratory: social-media processing (extended geometry search), first key",
+  "false_flag_rate_cloaked": 0.0,
+  "false_flag_rate_unlocked": 0.0,
+  "purified_flag_rate": 0.9991666666666666,
+  "per_processing": {
+   "cloak/wa": 0.0,
+   "cloak/ig": 0.0,
+   "cloak/flip": 0.0,
+   "cloak/rot3": 0.0,
+   "cloak/rotm3": 0.0,
+   "cloak/crop5": 0.0,
+   "unlock/wa": 0.0,
+   "unlock/ig": 0.0,
+   "unlock/flip": 0.0,
+   "unlock/rot3": 0.0,
+   "unlock/rotm3": 0.0,
+   "unlock/crop5": 0.0,
+   "pur/wa": 1.0,
+   "pur/ig": 1.0,
+   "pur/flip": 1.0,
+   "pur/rot3": 1.0,
+   "pur/rotm3": 1.0,
+   "pur/crop5": 0.995
+  }
+ },
+ "X_partial_on_confirm": {
+  "blend0.25/served_q75": 1.0,
+  "blend0.25/q50": 0.997,
+  "blend0.25/half": 1.0,
+  "blend0.25/screen": 1.0,
+  "blend0.5/served_q75": 1.0,
+  "blend0.5/q50": 1.0,
+  "blend0.5/half": 1.0,
+  "blend0.5/screen": 1.0,
+  "blend0.75/served_q75": 1.0,
+  "blend0.75/q50": 1.0,
+  "blend0.75/half": 1.0,
+  "blend0.75/screen": 1.0,
+  "keep1/served_q75": 1.0,
+  "keep12/served_q75": 1.0,
+  "boost0.5/served_q75": 1.0,
+  "boost_oracle0.5/served_q75": 1.0
+ },
+ "X_ablation_rules": {
+  "multiband_only": {
+   "benign_false_flags": 0.0,
+   "social_cloak_false_flags": 0.0,
+   "pur/served_q75": 1.0,
+   "blend0.25/served_q75": 1.0,
+   "keep1/served_q75": 0.996,
+   "keep12/served_q75": 0.0,
+   "boost0.5/served_q75": 0.0,
+   "boost_oracle0.5/served_q75": 0.0
+  },
+  "onesided_comb": {
+   "benign_false_flags": 0.0,
+   "social_cloak_false_flags": 0.0,
+   "pur/served_q75": 1.0,
+   "blend0.25/served_q75": 1.0,
+   "keep1/served_q75": 1.0,
+   "keep12/served_q75": 1.0,
+   "boost0.5/served_q75": 0.224,
+   "boost_oracle0.5/served_q75": 0.051
+  },
+  "twosided_dec19c": {
+   "benign_false_flags": 0.0,
+   "social_cloak_false_flags": 0.0,
+   "pur/served_q75": 1.0,
+   "blend0.25/served_q75": 1.0,
+   "keep1/served_q75": 1.0,
+   "keep12/served_q75": 1.0,
+   "boost0.5/served_q75": 1.0,
+   "boost_oracle0.5/served_q75": 1.0
+  }
+ },
+ "X_cost": {
+  "what": "per photo, this run's hardware (T4); median seconds and bytes",
+  "seconds_protect": 0.19384562969207764,
+  "seconds_check": 0.0610882043838501,
+  "seconds_check_extended": 0.8831003838115268,
+  "seconds_unlock": 0.0014498233795166016,
+  "c2_storage_bytes": {
+   "key": 32,
+   "gain_grid": 484,
+   "references": 16
+  },
+  "wrongkey_unlock_still_cloaked_share": 1.0
+ },
+ "H3a": {
+  "what": "AUC, benign vs the new A3 attacker's output (trained against the full two-sided rule)",
+  "auc": 0.9976979166666666,
+  "ci95": [
+   0.9956659375,
+   0.9993360416666667
+  ],
+  "bar": "AUC >= 0.95",
+  "p": 0.0004997501249375312,
+  "n_faces": 200,
+  "p_holm": 0.001999000499750125,
+  "verdict": "PASS"
+ },
+ "H3b": {
+  "count": 85,
+  "n": 200,
+  "rate": 0.425,
+  "cp_upper95": 0.4855475590923176,
+  "bar": "rate <= 0.05",
+  "p": 0.999999999999928,
+  "per_attack": {
+   "a3": {
+    "not_flagged": 0.6,
+    "edit_matches": 0.705,
+    "evades": 0.425
+   },
+   "blend0.25": {
+    "not_flagged": 0.0,
+    "edit_matches": 0.66,
+    "evades": 0.0
+   },
+   "blend0.5": {
+    "not_flagged": 0.0,
+    "edit_matches": 0.755,
+    "evades": 0.0
+   },
+   "blend0.75": {
+    "not_flagged": 0.0,
+    "edit_matches": 0.85,
+    "evades": 0.0
+   },
+   "pur": {
+    "not_flagged": 0.0,
+    "edit_matches": 0.89,
+    "evades": 0.0
+   },
+   "keep1": {
+    "not_flagged": 0.0,
+    "edit_matches": 0.715,
+    "evades": 0.0
+   },
+   "keep12": {
+    "not_flagged": 0.0,
+    "edit_matches": 0.645,
+    "evades": 0.0
+   },
+   "boost0.5": {
+    "not_flagged": 0.0,
+    "edit_matches": 0.505,
+    "evades": 0.0
+   },
+   "boost_oracle0.5": {
+    "not_flagged": 0.0,
+    "edit_matches": 0.475,
+    "evades": 0.0
+   }
+  },
+  "clean_edit_matches": 0.855,
+  "arcface_robustness": {
+   "count": 106,
+   "n": 200,
+   "rate": 0.53,
+   "cp_upper95": 0.5899193553855362,
+   "bar": "rate <= 0.05",
+   "p": 0.999999999999928,
+   "per_attack": {
+    "a3": {
+     "not_flagged": 0.6,
+     "edit_matches": 0.9,
+     "evades": 0.53
+    },
+    "blend0.25": {
+     "not_flagged": 0.0,
+     "edit_matches": 0.885,
+     "evades": 0.0
+    },
+    "blend0.5": {
+     "not_flagged": 0.0,
+     "edit_matches": 0.935,
+     "evades": 0.0
+    },
+    "blend0.75": {
+     "not_flagged": 0.0,
+     "edit_matches": 0.965,
+     "evades": 0.0
+    },
+    "pur": {
+     "not_flagged": 0.0,
+     "edit_matches": 0.975,
+     "evades": 0.0
+    },
+    "keep1": {
+     "not_flagged": 0.0,
+     "edit_matches": 0.935,
+     "evades": 0.0
+    },
+    "keep12": {
+     "not_flagged": 0.0,
+     "edit_matches": 0.885,
+     "evades": 0.0
+    },
+    "boost0.5": {
+     "not_flagged": 0.0,
+     "edit_matches": 0.82,
+     "evades": 0.0
+    },
+    "boost_oracle0.5": {
+     "not_flagged": 0.0,
+     "edit_matches": 0.82,
+     "evades": 0.0
+    }
+   },
+   "clean_edit_matches": 0.97,
+   "verdict_same_bar_unadjusted": "FAIL"
+  },
+  "what": "share of faces where some attack (incl. A3, keep12, boost0.5, boost_oracle0.5) is NOT flagged AND an edit of it still matches",
+  "p_holm": 0.999999999999928,
+  "verdict": "FAIL"
+ },
+ "X_cloak_edit_test": {
+  "what": "plain V5 cloak, img2img edit test, both recognizers",
+  "vggface2": {
+   "clean": {
+    "share_below": 0.2625,
+    "ci95": [
+     0.21,
+     0.3125
+    ]
+   },
+   "cloak": {
+    "share_below": 0.5875,
+    "ci95": [
+     0.5325,
+     0.6425
+    ]
+   },
+   "box_unlocked": {
+    "share_below": 0.2775,
+    "ci95": [
+     0.2249375,
+     0.3275
+    ]
+   }
+  },
+  "arcface": {
+   "clean": {
+    "share_below": 0.0675,
+    "ci95": [
+     0.04,
+     0.0975
+    ]
+   },
+   "cloak": {
+    "share_below": 0.2475,
+    "ci95": [
+     0.1975,
+     0.2975
+    ]
+   },
+   "box_unlocked": {
+    "share_below": 0.08,
+    "ci95": [
+     0.0525,
+     0.1125
+    ]
+   }
+  }
+ }
+}
